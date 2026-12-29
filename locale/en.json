@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Life area",
+    "description": "A separate life-area setup for conversations. Manage external MCP servers, SSH execution hosts, built-in tools, skills, feature plugins and prompts once, and let every life-area conversation inherit changes dynamically while ordinary workspace conversations keep DSH defaults.",
+    "detail": "docs/DETAIL.md"
+  }
+}

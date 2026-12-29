@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local DSH state and credentials
+.dsh/
+.dsh-market/
+life-area/
+state.json
+.env
+.env.*
+*.credential
+*.credential.*
+
+# Exported or local conversation archives
+deepseek_data-*.zip
+
+# Logs, temporary files and coverage
+*.log
+*.tmp
+*.tmp-*
+*.bak
+coverage/
+.tmp/
+tmp/
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

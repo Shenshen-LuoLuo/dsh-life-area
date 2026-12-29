@@ -1,0 +1,67 @@
+{
+  "name": "@local/dsh-life-area",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "author": "Shenshen＆LuoLuo",
+  "contributors": [
+    "dp老师 (DeepSeek)"
+  ],
+  "homepage": "https://github.com/Shenshen-LuoLuo/dsh-life-area#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shenshen-LuoLuo/dsh-life-area.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shenshen-LuoLuo/dsh-life-area/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "life-area"
+  ],
+  "description": "独立的生活区会话配置管理器：为生活区会话统一管理 MCP、SSH 执行主机、内置工具、Skill、功能插件、提示词、专用模型连接与工作目录，并让配置动态继承。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./runtime": "./runtime.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "models.js",
+    "runtime.js",
+    "shared.js",
+    "reasoning.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  }
+}
